@@ -1,0 +1,8 @@
+
+{
+  "name": "CareerPilot AI",
+  "description": "A Yoodli-inspired CareerPilot AI interview platform with voice assistance, real-time feedback, and role-specific coaching.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
